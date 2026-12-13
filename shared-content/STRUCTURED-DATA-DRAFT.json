@@ -1,0 +1,42 @@
+{
+  "_comment": "Fictional Quadvexa DEMO-05 structured-data draft for hosted builders. Intentionally omits unverified streetAddress, telephone, openingHours, sameAs, reviews, or aggregateRating.",
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://demo-placeholder.invalid/#organization",
+      "name": "Cedar & Stone Interiors (Quadvexa Technical Demo)",
+      "description": "Fictional residential interior design and custom joinery planning studio used solely for Quadvexa hosted website builder SEO/GEO/AEO capability verification.",
+      "url": "https://demo-placeholder.invalid/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://demo-placeholder.invalid/#website",
+      "url": "https://demo-placeholder.invalid/",
+      "name": "Cedar & Stone Interiors",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://demo-placeholder.invalid/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://demo-placeholder.invalid/#webpage",
+      "url": "https://demo-placeholder.invalid/",
+      "name": "Cedar & Stone Interiors | Space Planning & Joinery Demo",
+      "description": "Fictional interior design & renovation studio demo by Quadvexa featuring structured space planning, cabinetry layouts, and clear FAQs.",
+      "isPartOf": {
+        "@id": "https://demo-placeholder.invalid/#website"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://demo-placeholder.invalid/#service-space-planning",
+      "serviceType": "Residential Interior Space Planning",
+      "provider": {
+        "@id": "https://demo-placeholder.invalid/#organization"
+      },
+      "description": "Scaled floor plans, circulation analysis, furniture clearances, and lighting overlay documentation (demonstration scope only)."
+    }
+  ]
+}

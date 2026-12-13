@@ -1,0 +1,291 @@
+{
+  "evidenceClassification": "Platform Observation \u2014 External Official Showcase",
+  "disclaimer": "Read-only observation of third-party vendor showcase templates. Never cite as Quadvexa implementation proof or client results.",
+  "capturedAt": "2026-12-12T12:41:55.599Z",
+  "chromiumExecutable": "local-playwright-chromium (sanitized path)",
+  "platforms": {
+    "webflow": {
+      "label": "Webflow Official Showcase (Coolvia)",
+      "url": "https://coolvia.webflow.io/",
+      "origin": "https://coolvia.webflow.io",
+      "rawStatus": 200,
+      "rawBodyLength": 124963,
+      "robotsStatus": 200,
+      "llmsStatus": 404,
+      "rankxAuditExit": 0,
+      "rankxCrawlersExit": 1,
+      "domSummary": {
+        "title": "Coolvia - Webflow HTML Website Template",
+        "h1Count": 1,
+        "canonical": null,
+        "robotsMeta": null,
+        "imgMissingAlt": 27,
+        "imgTotal": 231,
+        "imgLazyFirst": "lazy",
+        "jsonLdCount": 0,
+        "renderedTextLength": 7337,
+        "desktopOverflowPx": 0,
+        "mobileOverflowPx": 0
+      },
+      "axeViolationsCount": 2,
+      "wixInnerTemplate": null,
+      "lighthouse": {
+        "mobile": {
+          "status": "OK",
+          "formFactor": "mobile",
+          "finalDisplayedUrl": "https://coolvia.webflow.io/",
+          "scores": {
+            "performance": 33,
+            "accessibility": 93,
+            "bestPractices": 96,
+            "seo": 66
+          },
+          "metrics": {
+            "lcpMs": 9307.581500000002,
+            "cls": 0.013706718565673306,
+            "tbtMs": 1152.8110000000015,
+            "fcpMs": 6071.9580000000005,
+            "speedIndexMs": 9329.555886350066
+          },
+          "seoWeightedFailures": [
+            {
+              "id": "is-crawlable",
+              "title": "Page is blocked from indexing",
+              "score": 0,
+              "displayValue": null
+            }
+          ],
+          "runtimeError": null
+        },
+        "desktop": {
+          "status": "OK",
+          "formFactor": "desktop",
+          "finalDisplayedUrl": "https://coolvia.webflow.io/",
+          "scores": {
+            "performance": 72,
+            "accessibility": 93,
+            "bestPractices": 96,
+            "seo": 66
+          },
+          "metrics": {
+            "lcpMs": 2049.395,
+            "cls": 0.02425825475745564,
+            "tbtMs": 201.21580000000017,
+            "fcpMs": 1528.3212,
+            "speedIndexMs": 3027.119124139519
+          },
+          "seoWeightedFailures": [
+            {
+              "id": "is-crawlable",
+              "title": "Page is blocked from indexing",
+              "score": 0,
+              "displayValue": null
+            }
+          ],
+          "runtimeError": null
+        }
+      }
+    },
+    "squarespace": {
+      "label": "Squarespace Official Showcase (Altaloma Fluid Demo)",
+      "url": "https://altaloma-fluid-demo.squarespace.com/",
+      "origin": "https://altaloma-fluid-demo.squarespace.com",
+      "rawStatus": 200,
+      "rawBodyLength": 231844,
+      "robotsStatus": 200,
+      "llmsStatus": 404,
+      "rankxAuditExit": 0,
+      "rankxCrawlersExit": 0,
+      "domSummary": {
+        "title": "Alta Loma",
+        "h1Count": 2,
+        "canonical": "https://altaloma-fluid-demo.squarespace.com",
+        "robotsMeta": null,
+        "imgMissingAlt": 3,
+        "imgTotal": 10,
+        "imgLazyFirst": null,
+        "jsonLdCount": 1,
+        "renderedTextLength": 903,
+        "desktopOverflowPx": 0,
+        "mobileOverflowPx": 0
+      },
+      "axeViolationsCount": 3,
+      "wixInnerTemplate": null,
+      "lighthouse": {
+        "mobile": {
+          "status": "OK",
+          "formFactor": "mobile",
+          "finalDisplayedUrl": "https://altaloma-fluid-demo.squarespace.com/",
+          "scores": {
+            "performance": 36,
+            "accessibility": 88,
+            "bestPractices": 100,
+            "seo": 85
+          },
+          "metrics": {
+            "lcpMs": 12253.617499999997,
+            "cls": 0,
+            "tbtMs": 1049,
+            "fcpMs": 5325.1404999999995,
+            "speedIndexMs": 7863.016869763437
+          },
+          "seoWeightedFailures": [
+            {
+              "id": "meta-description",
+              "title": "Document does not have a meta description",
+              "score": 0,
+              "displayValue": null
+            },
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "score": 0,
+              "displayValue": "1 link found"
+            }
+          ],
+          "runtimeError": null
+        },
+        "desktop": {
+          "status": "OK",
+          "formFactor": "desktop",
+          "finalDisplayedUrl": "https://altaloma-fluid-demo.squarespace.com/",
+          "scores": {
+            "performance": 69,
+            "accessibility": 88,
+            "bestPractices": 100,
+            "seo": 85
+          },
+          "metrics": {
+            "lcpMs": 3019.4949999999994,
+            "cls": 0,
+            "tbtMs": 182.46024999999986,
+            "fcpMs": 1453.1792499999997,
+            "speedIndexMs": 2216.5022235097113
+          },
+          "seoWeightedFailures": [
+            {
+              "id": "meta-description",
+              "title": "Document does not have a meta description",
+              "score": 0,
+              "displayValue": null
+            },
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "score": 0,
+              "displayValue": "1 link found"
+            }
+          ],
+          "runtimeError": null
+        }
+      }
+    },
+    "wix": {
+      "label": "Wix Official Template Viewer (wh-1169)",
+      "url": "https://www.wix.com/website-template/view/html/wh-1169",
+      "origin": "https://www.wix.com",
+      "rawStatus": 200,
+      "rawBodyLength": 22735,
+      "robotsStatus": 200,
+      "llmsStatus": 200,
+      "rankxAuditExit": 0,
+      "rankxCrawlersExit": 0,
+      "domSummary": {
+        "title": "Design Blog (Fine) Website Template | WIX",
+        "h1Count": 1,
+        "canonical": "https://www.wix.com/website-template/view/html/wh-1169",
+        "robotsMeta": null,
+        "imgMissingAlt": 0,
+        "imgTotal": 0,
+        "imgLazyFirst": null,
+        "jsonLdCount": 2,
+        "renderedTextLength": 116,
+        "desktopOverflowPx": 0,
+        "mobileOverflowPx": 174
+      },
+      "axeViolationsCount": 3,
+      "wixInnerTemplate": {
+        "iframeSrc": "https://www.wix.com/demone2/design-blog?experimentsoff=specs.thunderbolt.viewport_hydration_extended_react_18",
+        "rawStatus": 200,
+        "robotsStatus": 200,
+        "title": "Home | Design Blog",
+        "h1Count": 1,
+        "canonical": "https://www.wix.com/demone2/design-blog",
+        "robotsMeta": "noindex",
+        "imgMissingAlt": 3,
+        "imgTotal": 9,
+        "imgLazyFirst": null,
+        "jsonLdCount": 0,
+        "axeViolationsCount": 1
+      },
+      "lighthouse": {
+        "innerMobile": {
+          "status": "OK",
+          "formFactor": "mobile",
+          "finalDisplayedUrl": "https://www.wix.com/demone2/design-blog?experimentsoff=specs.thunderbolt.viewport_hydration_extended_react_18",
+          "scores": {
+            "performance": 38,
+            "accessibility": 96,
+            "bestPractices": 96,
+            "seo": 61
+          },
+          "metrics": {
+            "lcpMs": 10422.713000000003,
+            "cls": 0.0003585625835672894,
+            "tbtMs": 2177.706749999992,
+            "fcpMs": 2323.969,
+            "speedIndexMs": 6183.449614751355
+          },
+          "seoWeightedFailures": [
+            {
+              "id": "meta-description",
+              "title": "Document does not have a meta description",
+              "score": 0,
+              "displayValue": null
+            },
+            {
+              "id": "is-crawlable",
+              "title": "Page is blocked from indexing",
+              "score": 0,
+              "displayValue": null
+            }
+          ],
+          "runtimeError": null
+        },
+        "innerDesktop": {
+          "status": "OK",
+          "formFactor": "desktop",
+          "finalDisplayedUrl": "https://www.wix.com/demone2/design-blog?experimentsoff=specs.thunderbolt.viewport_hydration_extended_react_18",
+          "scores": {
+            "performance": 57,
+            "accessibility": 96,
+            "bestPractices": 96,
+            "seo": 61
+          },
+          "metrics": {
+            "lcpMs": 3377.096749999999,
+            "cls": 0.00010794163470954159,
+            "tbtMs": 390.70849999999973,
+            "fcpMs": 1208.54,
+            "speedIndexMs": 2261.095250344325
+          },
+          "seoWeightedFailures": [
+            {
+              "id": "meta-description",
+              "title": "Document does not have a meta description",
+              "score": 0,
+              "displayValue": null
+            },
+            {
+              "id": "is-crawlable",
+              "title": "Page is blocked from indexing",
+              "score": 0,
+              "displayValue": null
+            }
+          ],
+          "runtimeError": null
+        }
+      }
+    }
+  }
+}
